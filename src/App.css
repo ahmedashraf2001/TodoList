@@ -1,0 +1,25 @@
+.iconbtn{
+  transition: all 0.4s !important;
+}
+.iconbtn:hover{
+  background-color: #ff9800 !important;
+  box-shadow: 0px 7px 7px rgb(0, 0, 0,0.5);
+}
+.cardtodo{
+  transition: all 0.2s !important;
+}
+.cardtodo:hover{  
+  padding-top:5px ;
+  padding-bottom: 5px ;
+   box-shadow: 0px 7px 7px rgb(0, 0, 0,0.5);
+}
+@font-face {
+  font-family: Oswald;
+  src: url("/public/fonts/Oswald-Light.ttf");
+  font-weight: 200;
+}
+@font-face {
+  font-family: Oswald;
+  src: url("/public/fonts/Oswald-Bold.ttf");
+  font-weight: 900;
+}
